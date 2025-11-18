@@ -1,0 +1,94 @@
+<h1 class="page-title">Pruebas de Recuperación</h1>
+
+<div class="definition-box">
+    <p>La <strong>Prueba de Recuperación</strong> es un tipo de prueba de software no funcional que evalúa la capacidad de un sistema para <strong>recuperarse de fallos, interrupciones o desastres</strong> y volver a funcionar normalmente.</p>
+    <p>Su objetivo principal es verificar que el sistema puede <strong>restaurar sus operaciones, datos y funcionalidades</strong> después de experimentar una falla inesperada.</p>
+</div>
+
+<h2 class="section-title">Funcionamiento</h2>
+
+<ul class="strategy-list">
+    <li><span class="key-concept"><strong>Simulación de fallos</strong></span>: Se crean escenarios controlados que imitan fallas reales del sistema.</li>
+    <li><span class="key-concept"><strong>Monitoreo del comportamiento</strong></span>: Se observa cómo responde el sistema ante la falla.</li>
+    <li><span class="key-concept"><strong>Evaluación de la recuperación</strong></span>: Se mide el tiempo y la efectividad del proceso de restauración.</li>
+    <li><span class="key-concept"><strong>Verificación de integridad</strong></span>: Se confirma que los datos y funcionalidades se mantienen íntegros.</li>
+</ul>
+
+<h2 class="section-title">Proceso de implementación</h2>
+
+<div class="explanation-note">
+    <h4 class="key-concept">Fase de Planificación</h4>
+    <ul class="clean-list">
+        <li>Identificar <strong>componentes críticos</strong> del sistema.</li>
+        <li>Definir tipos de fallos a simular (hardware, software, red, energía).</li>
+        <li>Establecer <strong>criterios de éxito</strong> y <strong>tiempos de recuperación aceptables</strong>.</li>
+        <li>Preparar entornos de prueba aislados.</li>
+    </ul>
+</div>
+
+<div class="explanation-note">
+    <h4 class="key-concept">Fase de Ejecución</h4>
+    <ul class="clean-list">
+        <li>Provocar fallos controlados (desconexión de base de datos, corte de energía, etc.).</li>
+        <li>Activar mecanismos de recuperación automáticos o manuales.</li>
+        <li>Documentar <strong>tiempos de detección, respuesta y restauración</strong>.</li>
+        <li>Verificar que los datos no se corrompan durante el proceso.</li>
+    </ul>
+</div>
+
+<h2 class="section-title">Tipos de escenarios comunes</h2>
+
+<div class="feature-box is-info">
+    <ul class="feature-box-list">
+        <li>Caída del servidor principal</li>
+        <li>Fallos en la base de datos</li>
+        <li>Interrupciones de conectividad de red</li>
+        <li>Cortes de energía eléctrica</li>
+        <li>Fallos de almacenamiento</li>
+        <li>Sobrecarga del sistema</li>
+    </ul>
+</div>
+
+<h2 class="section-title">Su importancia</h2>
+
+<ul class="advantage-list">
+    <li>
+        <span class="key-concept"><strong>Continuidad del negocio</strong></span>
+        <p>Garantiza que las operaciones puedan continuar con mínimas interrupciones, protegiendo ingresos y productividad.</p>
+    </li>
+    <li>
+        <span class="key-concept"><strong>Protección de datos</strong></span>
+        <p>Verifica que los mecanismos de respaldo y restauración funcionan correctamente, evitando pérdidas de información.</p>
+    </li>
+    <li>
+        <span class="key-concept"><strong>Confianza del usuario</strong></span>
+        <p>Los sistemas que se recuperan rápidamente de fallos mantienen la confianza y satisfacción de los usuarios finales.</p>
+    </li>
+    <li>
+        <span class="key-concept"><strong>Cumplimiento normativo</strong></span>
+        <p>Muchas industrias requieren planes de recuperación ante desastres como parte de sus regulaciones.</p>
+    </li>
+    <li>
+        <span class="key-concept"><strong>Optimización de procesos</strong></span>
+        <p>Permite refinar los procedimientos de recuperación, reduciendo el <strong>RTO</strong> (Recovery Time Objective) y el <strong>RPO</strong> (Recovery Point Objective).</p>
+    </li>
+</ul>
+
+<div class="explanation-note">
+    <p>La Prueba de Recuperación es especialmente crítica en <strong>sistemas de misión crítica</strong> donde el tiempo de inactividad puede tener consecuencias graves, como sistemas hospitalarios, plataformas financieras, o servicios de emergencia.</p>
+</div>
+
+<h2 class="section-title">Ejemplo de prueba de recuperación</h2>
+
+<ul class="strategy-list">
+    <li>
+        <span class="key-concept"><strong>Fallo de Conexión de Red</strong></span>
+        <p>Desconectar y luego volver a conectar el cable de red mientras la aplicación recibe datos. Analizar la capacidad de la aplicación para continuar recibiendo datos desde el punto en el que se cortó la conexión.</p>
+    </li>
+    <li>
+        <span class="key-concept"><strong>Fallo del Sistema Operativo</strong></span>
+        <p>Reiniciar el sistema mientras un navegador tiene un número definido de sesiones abiertas y verificar si el navegador puede recuperarlas todas o no.</p>
+    </li>
+</ul>
+
+<figure class="image"><img src="../../img/8.png" alt="Diagrama de prueba de recuperación"></figure>

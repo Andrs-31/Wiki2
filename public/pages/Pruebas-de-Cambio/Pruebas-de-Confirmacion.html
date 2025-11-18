@@ -1,0 +1,25 @@
+<h1 class="page-title">Pruebas de Cambio - Pruebas de Confirmación</h1>
+
+<figure class="image"><img src="../../img/confirmation-testing-or-retesting.png" alt="Diagrama de Pruebas de Confirmación"></figure>
+
+<div class="definition-box">
+    <p>La <strong>prueba de confirmación</strong> (o prueba de revalidación) es un tipo de prueba que se realiza <strong>después de corregir un defecto</strong> para comprobar que la corrección realmente solucionó el problema.</p>
+    <p>Es el proceso de <strong>volver a ejecutar un caso de prueba que previamente había fallado</strong>, con el fin de verificar que el defecto reportado fue efectivamente corregido.</p>
+</div>
+
+<div class="explanation-note">
+    <p>La prueba de confirmación ocurre después de las pruebas iniciales (como las pruebas unitarias, de integración o del sistema), cuando se ha identificado y corregido un error.</p>
+</div>
+
+<h2 class="section-title">Flujo del Proceso</h2>
+
+<div class="feature-box is-success">
+    <span class="key-concept"><strong>Pasos de la Prueba de Confirmación</strong></span>
+    <ol class="feature-box-list ordered-list">
+        <li>Se ejecutan pruebas, y se <strong>detecta un fallo</strong>.</li>
+        <li>Se reporta el defecto al desarrollador.</li>
+        <li>El desarrollador <strong>corrige el código</strong>.</li>
+        <li>Se ejecuta una prueba de confirmación sobre el <strong>mismo caso de prueba que falló</strong>.</li>
+        <li>Si pasa correctamente, <strong>se confirma la corrección</strong>.</li>
+    </ol>
+</div>

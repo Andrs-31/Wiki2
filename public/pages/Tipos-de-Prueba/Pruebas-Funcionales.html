@@ -1,0 +1,62 @@
+<h1 class="page-title">Tipos de Prueba - Pruebas Funcionales</h1>
+
+<div class="definition-box">
+    <figure class="image"><img src="../../img/2022-04-20-func-vs-non-func.jpg" alt="Funcional vs No Funcional" class="align-center"></figure>
+    <p>Las pruebas funcionales <strong>comparan los resultados reales con los comportamientos esperados</strong>. Ofrecen una visión clara de las <strong>interacciones entre módulos</strong>, donde suelen ocurrir los errores.</p>
+</div>
+
+<h2 class="section-title">Tipos Comunes de Pruebas Funcionales</h2>
+<div class="feature-box">
+    <ul class="feature-box-list">
+        <li>Pruebas unitarias</li>
+        <li>Pruebas de integración</li>
+        <li>Pruebas de aceptación del usuario (UAT)</li>
+        <li>Pruebas de caja cerrada (caja negra)</li>
+    </ul>
+</div>
+
+<h2 class="section-title">Las pruebas funcionales pueden ser, según su ejecución:</h2>
+
+<ul class="strategy-list">
+    <li>
+        <span class="key-concept"><strong>Manuales</strong></span>
+        <p>Son las que ejecuta un tester <strong>como si fuese un usuario</strong>, siguiendo un *test plan* diseñado en el análisis de requisitos. El tester comprueba que se cumpla el resultado esperado. Si el resultado es distinto, se reporta un defecto con todo detalle.</p>
+        <div class="explanation-note">
+            El tester realiza las acciones indicadas en cada *step* del caso de prueba comprobando que se cumple el resultado.
+        </div>
+    </li>
+    <li>
+        <span class="key-concept"><strong>Automáticas</strong></span>
+        <p>Son pruebas funcionales que se automatizan para "ahorrar tiempo de pruebas". Se automatizan los casos de prueba que se repiten
+        <div class="explanation-note">
+            El objetivo es comprobar que nada de lo probado con anterioridad ha <strong>dejado de funcionar<strong> como debería (pruebas de regresión).
+        </div>
+    </li>
+</ul>
+
+<h2 class="section-title">Ejemplo de prueba funcional: Inicio de sesión</h2>
+
+<div class="explanation-note example-box">
+    <p><strong>Objetivo</strong>: Verificar que el sistema permita iniciar sesión correctamente con credenciales válidas.</p>
+    
+    <h3 class="key-concept">Caso de prueba</h3>
+    <ul>
+        <li><strong>Funcionalidad a probar</strong>: Inicio de sesión</li>
+        <li><strong>Entrada</strong>: Usuario: jair@gmail.com, Contraseña: 123456</li>
+        <li><strong>Acción</strong>: El usuario ingresa sus credenciales y presiona el botón "Iniciar sesión"</li>
+        <li><strong>Resultado esperado</strong>: El sistema redirige al usuario al panel principal y muestra su nombre en la esquina superior derecha.</li>
+    </ul>
+</div>
+
+
+<h3 class="section-subtitle">Resultado de la prueba</h3>
+
+<div class="feature-box is-success">
+    <p>Si el sistema cumple con lo esperado: <strong>Prueba funcional exitosa</strong></p>
+</div>
+
+<div class="feature-box is-danger">
+    <p>Si el sistema muestra error o no redirige: <strong>Prueba funcional fallida</strong></p>
+</div>
+
+<figure class="image"><img src="../../img/1.png" alt="Diagrama de flujo de prueba funcional"></figure>

@@ -1,0 +1,27 @@
+<h1 class="page-title">Pruebas de Rendimiento - Pruebas de Concurrencia</h1>
+
+<div class="definition-box">
+    <p>La <strong>prueba de concurrencia</strong> se define como una técnica de prueba para detectar defectos en una aplicación cuando <strong>varios usuarios inician sesión y realizan la misma acción al mismo tiempo</strong>.</p>
+</div>
+
+<div class="explanation-note">
+    <p>Las pruebas concurrentes también se conocen como <strong>pruebas multi-usuario</strong>. Probar un programa concurrente es más complicado que probar un programa secuencial debido a problemas de <strong>no determinismo y sincronización</strong>.</p>
+</div>
+
+<figure class="image"><img src="../../img/4.png" alt="Diagrama de pruebas de concurrencia" class="align-center"></figure>
+
+
+<h2 class="section-title">¿Por qué realizar pruebas de concurrencia?</h2>
+
+<div class="feature-box is-success">
+    <ul class="feature-box-list">
+        <li>
+            <span class="key-concept"><strong>Identifica los efectos de acceso concurrente</strong></span>
+            <p>Se enfoca en acceder a los mismos registros de base de datos, módulos o código de aplicación al mismo tiempo.</p>
+        </li>
+        <li>
+            <span class="key-concept"><strong>Mide el nivel de bloqueo y uso de recursos</strong></span>
+            <p>Identifica y mide el nivel de bloqueo (*locking*), bloqueo mutuo (*deadlocking*) y uso de código de un solo subproceso y la restricción del acceso a recursos compartidos.</p>
+        </li>
+    </ul>
+</div>

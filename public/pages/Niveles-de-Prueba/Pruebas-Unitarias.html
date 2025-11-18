@@ -1,0 +1,44 @@
+<h1 class="page-title">Niveles de Prueba - Pruebas Unitarias</h1>
+
+<div class="definition-box">
+    <p>Una prueba unitaria es un bloque de código que verifica la precisión de un bloque más pequeño y aislado de código de aplicación, normalmente una función o un método. La prueba unitaria está diseñada para verificar que el bloque de código se ejecuta según lo esperado, de acuerdo con la lógica teórica del desarrollador.</p>
+</div>
+
+<h2 class="section-title">Estrategias de pruebas unitarias</h2>
+<p>Para crear pruebas unitarias, puede seguir algunas técnicas básicas para garantizar que se consideren todos los posibles escenarios de casos de prueba.</p>
+
+<ul class="strategy-list">
+    <li>
+        <span class="key-concept"><strong>Verificaciones lógicas</strong></span>
+        <p>¿El sistema realiza los cálculos correctos y sigue la ruta adecuada en el código cuando se le proporciona una entrada correcta y esperada? ¿Las entradas proporcionadas consideran todas las posibles rutas del código?</p>
+    </li>
+    <li>
+        <span class="key-concept"><strong>Verificación de los límites</strong></span>
+        <p>¿Cómo responde el sistema a las entradas proporcionadas? ¿Cómo responde a las entradas típicas, los casos periféricos o las entradas inválidas?</p>
+        <p class="example-box">Supongamos que espera una entrada entera entre 3 y 7. ¿Cómo responde el sistema cuando se utiliza un 5 (entrada típica), un 3 (caso periférico) o un 9 (entrada inválida)?</p>
+    </li>
+    <li>
+        <span class="key-concept"><strong>Manejo de errores</strong></span>
+        <p>¿Cómo responde el sistema cuando hay errores en las entradas? ¿Se le pide al usuario que introduzca otra entrada? ¿Se bloquea el software?</p>
+    </li>
+    <li>
+        <span class="key-concept"><strong>Verificaciones orientadas a objetos</strong></span>
+        <p>Si el estado de algún objeto persistente cambia al ejecutar el código, ¿se actualiza el objeto como corresponde?</p>
+    </li>
+</ul>
+
+<h2 class="section-title">Ventajas de las pruebas unitarias</h2>
+<p>Las pruebas unitarias benefician a los proyectos de desarrollo de software de muchas maneras.</p>
+
+<ul class="advantage-list">
+    <li>
+        <span class="key-concept"><strong>Detección eficaz de errores</strong></span>
+        <p>Si hay errores de entrada, salida o basados en la lógica dentro de un bloque de código, las pruebas unitarias ayudan a detectarlos antes de que los errores lleguen a producción... Las pruebas fallan (o como se le suelen llamar pruebas rotas), indica errores basados en la regresión. Los desarrolladores no dedican mucho tiempo a las actividades de depuración.</p>
+    </li>
+    <li>
+        <span class="key-concept"><strong>Documentación</strong></span>
+        <p>Otros desarrolladores leen las pruebas para ver qué comportamientos se espera que muestre el código cuando se ejecute. Utilizan la información para modificar o refactorizar el código...</p>
+    </li>
+</ul>
+
+<figure class="image"><img src="../../img/picture1-2.png" alt="picture1-2.png"></figure>

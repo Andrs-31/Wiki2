@@ -1,0 +1,89 @@
+<h1 class="page-title">Pruebas de Cambio - Pruebas de Regresión</h1>
+
+<div class="definition-box">
+    <p>Las <strong>pruebas de regresión</strong> tienen el objeto de descubrir errores (bugs) o carencias de funcionalidad causados por la realización de un <strong>cambio en el programa</strong>.</p>
+    <p>El propósito es asegurar que los casos de prueba que ya habían sido exitosos <strong>permanezcan así</strong>. Se recomienda que sean <strong>automatizadas</strong> para reducir el tiempo y esfuerzo.</p>
+</div>
+
+<div class="explanation-note">
+    <p>Se consideran el subconjunto de pruebas planificadas que se seleccionan para ser ejecutadas, generalmente de forma <strong>automática y periódicamente</strong> en cada nueva liberación del producto/software, con el objetivo de verificar que el producto <strong>no haya sufrido regresiones</strong>.</p>
+</div>
+
+<h2 class="section-title">Tipos de regresión</h2>
+
+<div class="explanation-note">
+    <h3 class="key-concept">Clasificación de ámbito</h3>
+    <ul class="clean-list">
+        <li><strong>Local</strong>: los cambios introducen nuevos errores.</li>
+        <li><strong>Desenmascarada</strong>: los cambios revelan errores previos.</li>
+        <li><strong>Remota</strong>: los cambios vinculan algunas partes del programa (módulo) e introducen errores en ella.</li>
+    </ul>
+</div>
+
+<div class="explanation-note">
+    <h3 class="key-concept">Clasificación temporal</h3>
+    <ul class="clean-list">
+        <li><strong>Nueva característica</strong>: los cambios realizados respecto a nuevas funcionalidades introducen errores en otras novedades en la misma versión.</li>
+        <li><strong>Característica preexistente</strong>: los cambios realizados respecto a nuevas funcionalidades introducen errores en funcionalidad existente de previas versiones.</li>
+    </ul>
+</div>
+
+<figure class="image"><img src="../../img/regresyon-testi.jpg" alt="Diagrama de regresión testing"></figure>
+
+
+<h2 class="section-title">¿Cuándo debe aplicar las pruebas de regresión?</h2>
+
+<ul class="strategy-list">
+    <li>
+        <span class="key-concept"><strong>1. Implementación de características</strong></span>
+        <p>Las funciones añadidas pueden tener resultados inesperados. Se usa para identificar problemas asociados con la adición de nuevas características, tanto en backend como en frontend.</p>
+    </li>
+    <li>
+        <span class="key-concept"><strong>2. Cambios en el código base</strong></span>
+        <p>Necesario incluso si no se han añadido características importantes, después de optimizaciones, correcciones de parches y otros cambios de configuración.</p>
+    </li>
+    <li>
+        <span class="key-concept"><strong>3. Durante los retrasos</strong></span>
+        <p>Útiles como estrategia de mantenimiento durante el tiempo de inactividad en el desarrollo para garantizar que no se pase por alto ningún problema.</p>
+    </li>
+    <li>
+        <span class="key-concept"><strong>4. Después de que se produzcan otros errores</strong></span>
+        <p>Ayudan a identificar y diagnosticar problemas aparentemente no relacionados con los cambios recientes, o problemas de código que han tardado en manifestarse.</p>
+    </li>
+</ul>
+
+<h2 class="section-title">¿Como Funciona?</h2>
+<div class="feature-box is-warning">
+    <ul class="feature-box-list">
+        <li><span class="key-concept"><strong>Reejecución de casos</strong></span>
+            <p>Se reejecutan casos de prueba previamente diseñados sobre las áreas del software que podrían verse afectadas por el cambio.</p></li>
+        <li><span class="key-concept"><strong>Detección de fallos</strong></span>
+            <p>Se detecta si alguna funcionalidad que antes estaba bien ahora falla.</p></li>
+        <li><span class="key-concept"><strong>Apoyo en automatización</strong></span>
+            <p>Generalmente se apoya en herramientas de automatización, dado que puede implicar muchas repeticiones.</p></li>
+    </ul>
+</div>
+
+<h2 class="section-title">Su importancia</h2>
+<div class="feature-box is-success">
+    <ul class="feature-box-list">
+        <li>Garantiza la <strong>estabilidad del sistema</strong> después de cada cambio.</li>
+        <li>Ayuda a <strong>prevenir la reaparición de errores corregidos</strong>.</li>
+        <li>Mantiene la <strong>confianza</strong> en la calidad del producto a lo largo de su evolución.</li>
+        <li>Permite una <strong>entrega continua y ágil</strong> (especialmente si es automatizada).</li>
+        <li>Es esencial en proyectos grandes donde múltiples equipos realizan <strong>cambios simultáneamente</strong>.</li>
+    </ul>
+</div>
+
+<h2 class="section-title">Implementación (Pasos)</h2>
+<div class="explanation-note">
+    <ol class="feature-box-list ordered-list">
+        <li><strong>Identificación del cambio</strong>: se analiza qué módulos o componentes fueron modificados.</li>
+        <li><strong>Selección de casos de prueba</strong>: se eligen pruebas relevantes de regresión de la suite ya existente.</li>
+        <li><strong>Ejecución</strong>: se corren esos casos (manual o automáticamente).</li>
+        <li><strong>Comparación de resultados</strong>: se contrastan los resultados actuales con los anteriores.</li>
+        <li><strong>Reporte de incidentes</strong>: si aparecen fallas, se documentan y corrigen.</li>
+    </ol>
+</div>
+
+<figure class="image"><img src="../../img/what-is-regression-testing.png" alt="Diagrama de flujo de regresión testing"></figure>

@@ -1,0 +1,366 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #121212;
+  color: #eee;
+  /* ---------------------------------------------------- */
+  /* 1. CLAVE: Deshabilita el scroll en todo el documento */
+  overflow: hidden; 
+  /* ---------------------------------------------------- */
+}
+
+.container {
+  display: flex;
+  /* 2. CLAVE: Asegura que el contenedor principal ocupe toda la altura */
+  height: 100vh; 
+}
+
+.sidebar {
+  width: 250px;
+  background: #1f1f1f;
+  padding: 20px;
+  box-sizing: border-box;
+
+  /* 3. CLAVE: Fija la altura y permite el scroll interno */
+  height: 100vh;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;  
+
+  /* Evita que el scroll del sidebar mueva el body */
+  overscroll-behavior: contain;
+}
+
+.sidebar h2 {
+  color: #ff9800;
+  margin-bottom: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin: 10px 0;
+}
+
+.sidebar a {
+  color: #ccc;
+  text-decoration: none;
+}   
+
+.sidebar a:hover {
+  color: #ff9800;
+}
+
+.content {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+}
+
+.content img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Estilos para WebKit (Chrome, Safari, Edge) */
+
+.sidebar::-webkit-scrollbar {
+  /* Define el ancho de la barra de scroll */
+  width: 8px; 
+}
+
+.sidebar::-webkit-scrollbar-track {
+  /* Define el fondo (track) de la barra de scroll */
+  background: #2b2b2b; /* Un tono un poco más claro que el sidebar */
+  border-radius: 4px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  /* Define el color del 'pulgar' (la parte que se mueve) */
+  background-color: #ff9800; /* Color naranja de tus enlaces */
+  border-radius: 4px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+  /* Oscurece ligeramente al pasar el ratón */
+  background-color: #e68900; 
+}
+
+/* Styles.css */
+
+/* TIPOGRAFÍA BASE (Podrías usar una fuente "tecno" como 'Roboto Mono' si la importas) */
+h1, h2, h3 {
+    color: #ff9800; /* Naranja como acento principal */
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 2.5rem;
+    border-bottom: 2px solid #333; /* Separador sutil */
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* EFECTO HOVER EN ENCABEZADOS DE CONTENIDO */
+.toc-header:hover {
+    color: #fff; /* Blanco */
+    transition: color 0.3s;
+}
+
+.hero-intro {
+    text-align: center;
+    padding: 20px 0 40px 0;
+    margin-bottom: 30px;
+    /* Fondo sutil (opcional) */
+    background: #1e1e1e; 
+    border-radius: 8px;
+}
+.hero-intro h1 {
+    font-size: 3.5rem;
+    color: #ff9800;
+    text-shadow: 0 0 10px rgba(255, 152, 0, 0.5); /* Efecto neón suave */
+    border-bottom: none;
+}
+.hero-intro .subtitle {
+    font-size: 1.2rem;
+    color: #ccc;
+    font-style: italic;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.concept-card {
+    background: #1e1e1e; /* Color de fondo sutil */
+    border: 1px solid #333; /* Borde oscuro */
+    padding: 20px;
+    border-radius: 8px;
+    /* Toque "tecno" con un borde de color en la parte superior */
+    border-top: 4px solid #ff9800; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.concept-card:hover {
+    transform: translateY(-5px); /* Pequeño efecto de levantamiento */
+    box-shadow: 0 8px 16px rgba(255, 152, 0, 0.2); /* Sombra con toque naranja */
+}
+
+.concept-card h3 {
+    margin-top: 0;
+    color: #fff; /* Títulos de las tarjetas en blanco para contraste */
+}
+
+.concept-card ul {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 15px;
+}
+
+.concept-card a {
+    color: #a0a0a0; /* Color gris suave para los enlaces */
+}
+.concept-card a:hover {
+    color: #ff9800; /* Resaltado naranja al pasar el ratón */
+    text-decoration: underline;
+}
+
+/* Caja de la definición principal */
+.definition-box {
+    background-color: #1f1f1f; /* Un gris oscuro para contraste */
+    border-left: 5px solid #ff9800; /* Borde naranja llamativo */
+    padding: 15px 20px;
+    margin-bottom: 25px;
+    border-radius: 4px;
+    font-size: 1.1rem;
+    font-style: italic;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+/* Estilo general para las listas de contenido */
+.strategy-list, .advantage-list {
+    list-style: none; /* Elimina los puntos o números predeterminados */
+    padding-left: 0;
+    margin-top: 20px;
+}
+
+.strategy-list li, .advantage-list li {
+    margin-bottom: 20px;
+    border-left: 3px solid #333; /* Línea de separación sutil */
+    padding-left: 15px;
+}
+
+/* Estilo para los títulos de los conceptos (ej: "Verificaciones lógicas") */
+.key-concept {
+    display: block;
+    color: #fff; /* Título en blanco puro */
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 8px;
+    /* Efecto "tecno": pequeño indicador naranja */
+    border-bottom: 2px dotted #ff9800;
+    padding-bottom: 4px;
+}
+
+/* Estilo para los párrafos de ejemplo */
+.example-box {
+    background-color: #2b2b2b; /* Fondo sutil para el ejemplo */
+    padding: 10px;
+    border-radius: 4px;
+    margin-top: 10px;
+    font-family: 'Courier New', monospace; /* Fuente monoespaciada para código/ejemplos */
+    color: #aaa;
+}
+
+.content figure.image {
+    text-align: center;
+    margin: 40px 0;
+    padding: 10px;
+    background: #1f1f1f;
+    border: 1px solid #333;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(255, 152, 0, 0.1); /* Sombra suave con el color de acento */
+}
+
+.content figure.image img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+}
+
+/* Styles.css (Añadir esta nueva regla) */
+
+/* Estilo para notas o explicaciones adicionales dentro de los conceptos */
+.explanation-note {
+    background-color: #252525; /* Fondo un poco más claro que el 1f1f1f */
+    padding: 10px 15px;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    color: #ccc;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    border-left: 3px solid #333; /* Borde simple para diferenciar */
+}
+/* Styles.css (Modificar si es necesario) */
+
+/* Ajuste de márgenes para párrafos dentro de los bloques de concepto */
+.strategy-list li p, .advantage-list li p {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+/* Styles.css (Añadir esta nueva regla) */
+
+.feature-box {
+    background-color: #1e1e1e; /* Color oscuro */
+    padding: 20px;
+    border-radius: 8px;
+    margin: 30px 0;
+    border-left: 6px solid #ff9800; /* Borde naranja fuerte */
+}
+
+.feature-box ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.feature-box li {
+    padding: 8px 0;
+    color: #ccc;
+    font-size: 1.05rem;
+    border-bottom: 1px dotted #333; /* Separación de lista */
+    /* Icono de palomita o check (requiere Unicode o una fuente de íconos) */
+    position: relative;
+    padding-left: 30px;
+}
+
+/* Simulación de ícono de palomita usando CSS */
+.feature-box li::before {
+    content: '✅'; /* Un checkmark de emoji, o usa '▶' si prefieres */
+    color: #ff9800; /* El color de acento no aplica bien al emoji */
+    position: absolute;
+    left: 0;
+    font-size: 1.1em;
+}
+
+/* MODIFICADOR: Éxito/Ventajas */
+.feature-box.is-success {
+    border-left-color: #4CAF50; /* Verde para éxito/Ventajas */
+}
+.feature-box.is-success li::before {
+    content: '✅';
+}
+
+/* MODIFICADOR: Peligro/Desventajas */
+.feature-box.is-danger {
+    border-left-color: #f44336; /* Rojo para peligro/Desventajas */
+}
+.feature-box.is-danger li::before {
+    content: '❌'; /* Un ícono de X o peligro */
+}
+
+/* Asegura que el ul interno use el estilo de lista limpia del feature-box */
+.feature-box ul.feature-box-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+/* Styles.css (Nuevo CSS para Tablas) */
+
+.table-responsive {
+    /* Contenedor para hacer la tabla scrollable en móvil si es necesario */
+    overflow-x: auto;
+    margin: 25px 0;
+}
+
+.tecno-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #1e1e1e; /* Fondo oscuro similar a las cards */
+    border: 1px solid #333;
+    border-radius: 8px;
+    overflow: hidden; /* Para que el radio se vea bien */
+}
+
+.tecno-table thead th {
+    background-color: #ff9800; /* Naranja de acento */
+    color: #121212; /* Texto oscuro sobre naranja */
+    padding: 12px 15px;
+    text-align: left;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-bottom: 2px solid #333;
+}
+
+.tecno-table tbody tr {
+    border-bottom: 1px solid #333; /* Separador sutil */
+    transition: background-color 0.3s;
+}
+
+.tecno-table tbody tr:hover {
+    background-color: #2b2b2b; /* Resaltado al pasar el ratón */
+}
+
+.tecno-table tbody td {
+    padding: 15px;
+    color: #ccc;
+    line-height: 1.5;
+}
+
+/* La clase key-concept en el thead ya se encarga del color/peso en el HTML */
+
+/* CSS Mínimo de Soporte para Listas Ordenadas en el feature-box */
+.feature-box ol.feature-box-list {
+    list-style-type: decimal; /* Asegura la numeración */
+    margin-left: 20px;
+    padding-left: 0;
+}

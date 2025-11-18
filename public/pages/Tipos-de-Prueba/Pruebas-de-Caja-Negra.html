@@ -1,0 +1,49 @@
+<h1 class="page-title">Tipos de Prueba - Pruebas de Caja Negra</h1>
+
+<div class="definition-box">
+    <p>Las <strong>Pruebas de Caja Negra</strong> se realizan <strong>sin conocimiento de los componentes internos</strong> de un sistema. El evaluador define casos de prueba e interactúa con el software <strong>como lo haría un usuario</strong> para validar su funcionalidad, seguridad y rendimiento.</p>
+</div>
+
+<p>Análisis dinámico de código es un ejemplo de pruebas automatizadas de seguridad de caja negra. Los evaluadores definen casos de prueba e interactúan con el software como lo haría un usuario para validar que hace lo que debería, como debería.</p>
+
+<h2 class="section-title">Técnicas de Prueba de Caja Negra</h2>
+<p>Sin conocimiento interno de una aplicación, la estructura es importante para garantizar que la prueba cubra todos los casos necesarios. A continuación, algunas técnicas comunes:</p>
+
+<ul class="strategy-list">
+    <li>
+        <span class="key-concept"><strong>Prueba de clase de equivalencia</strong></span>
+        <p>Una aplicación puede seguir el mismo flujo de control para ciertos tipos de entradas. Los evaluadores identifican estas <strong>clases que producen los mismos resultados</strong> y solo prueban un valor dentro de esa clase.</p>
+        <div class="explanation-note">
+            <strong>Ejemplo:</strong> Una aplicación que solo es accesible para adultos puede finalizar si un usuario ingresa una edad menor de 18 años. Solo se prueba un valor menor a 18.
+        </div>
+    </li>
+    
+    <li>
+        <span class="key-concept"><strong>Evaluación del valor límite</strong></span>
+        <p>Los valores límite son <strong>entradas donde una aplicación cambia de un flujo de control a otro</strong>. Esta técnica prueba estas entradas para garantizar que el sistema maneje adecuadamente estos casos periféricos.</p>
+        <div class="explanation-note">
+            <strong>Ejemplo:</strong> Las edades de <strong>17 y 18</strong> son valores límite para la edad adulta. Se prueban ambas entradas para asegurar la transición correcta.
+        </div>
+    </li>
+    
+    <li>
+        <span class="key-concept"><strong>Prueba de la tabla de decisión</strong></span>
+        <p>Se utiliza para aplicaciones que toman decisiones basadas en una <strong>combinación de entradas</strong> (reglas de negocio complejas). Implica enumerar cada combinación de entradas, sus resultados esperados, y desarrollar un caso de prueba para validar cada una.</p>
+    </li>
+    
+    <li>
+        <span class="key-concept"><strong>Evaluación de la transición estatal</strong></span>
+        <p>Implica identificar situaciones donde la aplicación <strong>cambia de estado</strong> bajo ciertas condiciones. Se desarrollan casos de prueba para validar estas transiciones.</p>
+        <div class="explanation-note">
+            <strong>Ejemplo:</strong> Bloquear la cuenta de un usuario después de una cierta cantidad de intentos fallidos de autenticación.
+        </div>
+    </li>
+    
+    <li>
+        <span class="key-concept"><strong>Comprobación de errores</strong></span>
+        <p>Esta forma de evaluación busca <strong>errores comunes</strong> que un desarrollador pueda haber cometido, a menudo girando en torno a la desinfección de los insumos y las suposiciones sobre una entrada.</p>
+        <div class="explanation-note">
+            <strong>Ejemplo:</strong> Verificar si se manejó correctamente una entrada de <strong>cero en un campo numérico</strong> o si se restringió el juego de caracteres para un nombre.
+        </div>
+    </li>
+</ul>

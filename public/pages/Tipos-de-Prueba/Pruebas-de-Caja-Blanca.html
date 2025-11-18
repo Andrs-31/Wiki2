@@ -1,0 +1,31 @@
+<h1 class="page-title">Tipos de Prueba - Pruebas de Caja Blanca</h1>
+
+<div class="definition-box">
+    <p>La prueba de caja blanca es una técnica de prueba de software que consiste en probar la <strong>estructura interna y el diseño de un programa</strong>, en contraposición a los resultados externos o la experiencia del usuario final (Caja Negra).</p>
+</div>
+
+<p>Las pruebas de caja blanca son un término genérico que engloba muchos tipos diferentes de pruebas de software, incluidas las pruebas unitarias y las pruebas de integración. Llevadas a cabo suelen requerir <strong>ciertos conocimientos de programación informática</strong>.</p>
+
+<div class="explanation-note">
+    <p>Las pruebas de caja blanca se realizan en distintas fases del ciclo de pruebas para verificar el funcionamiento del código y la estructura internos, siendo lo más habitual durante las <strong>pruebas unitarias</strong> y, a veces, en las de integración.</p>
+    <p>También se pueden utilizar <strong>ad hoc</strong> para verificar el funcionamiento interno, siendo la forma más económica de aumentar la cobertura. Las revisiones formales del código ayudan a identificar fallos de seguridad y vulnerabilidades, o dónde está el error en el código.</p>
+</div>
+
+
+<h2 class="section-title">Ventajas</h2>
+<div class="feature-box is-success">
+    <ul class="feature-box-list">
+        <li>Permite detectar errores ocultos en la lógica interna.</li>
+        <li>Optimiza el código al revelar rutas innecesarias.</li>
+        <li>Se puede automatizar con herramientas de pruebas unitarias (JUnit, NUnit, pytest).</li>
+    </ul>
+</div>
+
+<h2 class="section-title">Desventajas</h2>
+<div class="feature-box is-danger">
+    <ul class="feature-box-list">
+        <li>Requiere <strong>alto conocimiento técnico</strong> de programación.</li>
+        <li>Puede ser costosa y lenta si el código es muy extenso.</li>
+        <li>No garantiza detectar errores en la <strong>funcionalidad general</strong> (ahí entra la caja negra).</li>
+    </ul>
+</div>
